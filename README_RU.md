@@ -33,3 +33,16 @@ QuickStack+ одним нажатием переносит совпадающи�
 Помести ZIP в `<мир>/datapacks/`, затем выполни `/reload`.
 
 Minecraft Java Edition **1.21.11** · Ванильный датапак · Namespace `x1_quickstack` · All Rights Reserved · X1miyaStudio
+
+## Галерея скриншотов
+
+<table>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/01_quickstack_vault.png" alt="Сортировка в двухъярусном складском зале" width="100%" /><br/><sub>Сортировка в двухъярусном складском зале</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/02_quickstack_amulet.png" alt="Тултип Амулета сортировки" width="100%" /><br/><sub>Тултип Амулета сортировки</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/03_quickstack_overview.png" alt="Панорама склада с категориями" width="100%" /><br/><sub>Панорама склада с категориями</sub></td>
+    <td></td>
+  </tr>
+</table>

@@ -33,3 +33,16 @@ For creative testing, `/function x1_quickstack:core/give_amulet` is still availa
 Place the ZIP in `<world>/datapacks/`, then run `/reload`.
 
 Minecraft Java Edition **1.21.11** · Vanilla datapack · Namespace `x1_quickstack` · All Rights Reserved · X1miyaStudio
+
+## In-Game Gallery
+
+<table>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/01_quickstack_vault.png" alt="QuickStack+ — Storage Hall Sorting" width="100%" /><br/><sub>QuickStack+ — Storage Hall Sorting</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/02_quickstack_amulet.png" alt="QuickStack+ — Sorting Amulet Tooltip" width="100%" /><br/><sub>QuickStack+ — Sorting Amulet Tooltip</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/03_quickstack_overview.png" alt="QuickStack+ — Two-Story Storage Vault" width="100%" /><br/><sub>QuickStack+ — Two-Story Storage Vault</sub></td>
+    <td></td>
+  </tr>
+</table>
