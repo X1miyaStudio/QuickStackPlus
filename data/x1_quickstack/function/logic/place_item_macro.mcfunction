@@ -1,5 +1,5 @@
-# Macro arguments: target_slot, source_slot, item_slot.
-$data modify storage x1_quickstack:transfer stack.Slot set value $(target_slot)b
-data modify block ~ ~ ~ Items append from storage x1_quickstack:transfer stack
+# Macro arguments: target_slot, item_slot
+$item replace block ~ ~ ~ container.$(target_slot) from entity @s $(item_slot)
 $item replace entity @s $(item_slot) with minecraft:air
+scoreboard players set #player_count x1_qs_tmp 0
 scoreboard players add @s x1_qs_item_count 1
