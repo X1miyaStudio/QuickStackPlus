@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:signs",
+    "#minecraft:hanging_signs",
+    "#minecraft:banners",
+    "#minecraft:eggs",
+    "minecraft:ender_pearl",
+    "minecraft:snowball",
+    "minecraft:bucket",
+    "minecraft:honey_bottle",
+    "minecraft:armor_stand",
+    "minecraft:written_book"
+  ]
+}

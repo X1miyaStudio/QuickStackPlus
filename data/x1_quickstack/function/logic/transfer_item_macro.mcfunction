@@ -1,32 +1,28 @@
-# Macro arguments: id, source_slot, item_slot.
-$item modify entity @s $(item_slot) x1_quickstack:transfer_amount
-$data modify storage x1_quickstack:transfer stack set from entity @s Inventory[{Slot:$(source_slot)b}]
-data remove storage x1_quickstack:transfer stack.Slot
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:0b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"0","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:1b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"1","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:2b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"2","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:3b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"3","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:4b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"4","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:5b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"5","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:6b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"6","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:7b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"7","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:8b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"8","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:9b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"9","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:10b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"10","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:11b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"11","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:12b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"12","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:13b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"13","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:14b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"14","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:15b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"15","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:16b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"16","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:17b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"17","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:18b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"18","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:19b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"19","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:20b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"20","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:21b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"21","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:22b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"22","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:23b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"23","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:24b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"24","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:25b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"25","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-$execute if data entity @s Inventory[{Slot:$(source_slot)b}] if data block ~ ~ ~ Items[{id:"$(id)"}] unless data block ~ ~ ~ Items[{Slot:26b}] run function x1_quickstack:logic/place_item_macro {"target_slot":"26","source_slot":"$(source_slot)","item_slot":"$(item_slot)"}
-execute if data storage x1_quickstack:transfer stack run data remove storage x1_quickstack:transfer stack
+# Macro arguments: id, item_slot
+# 1. Determine current stack count and accurate max_stack_size
+execute store result score #player_count x1_qs_tmp run data get storage x1_quickstack:transfer cur.count 1
+scoreboard players set #max_stack x1_qs_tmp 64
+$execute if items entity @s $(item_slot) #x1_quickstack:stack_size_16 run scoreboard players set #max_stack x1_qs_tmp 16
+$execute if items entity @s $(item_slot) #x1_quickstack:stack_size_1 run scoreboard players set #max_stack x1_qs_tmp 1
+execute if data storage x1_quickstack:transfer cur.components."minecraft:max_damage" run scoreboard players set #max_stack x1_qs_tmp 1
+execute if data storage x1_quickstack:transfer cur.components."minecraft:damage" run scoreboard players set #max_stack x1_qs_tmp 1
+execute if data storage x1_quickstack:transfer cur.components."minecraft:potion_contents" run scoreboard players set #max_stack x1_qs_tmp 1
+execute if data storage x1_quickstack:transfer cur.components."minecraft:container" run scoreboard players set #max_stack x1_qs_tmp 1
+execute if data storage x1_quickstack:transfer cur.components."minecraft:stored_enchantments" run scoreboard players set #max_stack x1_qs_tmp 1
+execute if data storage x1_quickstack:transfer cur.components."minecraft:max_stack_size" store result score #max_stack x1_qs_tmp run data get storage x1_quickstack:transfer cur.components."minecraft:max_stack_size" 1
+
+# 2. Record whether player item has components
+scoreboard players set #p_has_comp x1_qs_tmp 0
+execute if data storage x1_quickstack:transfer cur.components run scoreboard players set #p_has_comp x1_qs_tmp 1
+scoreboard players set #chest_has_match x1_qs_tmp 0
+
+# 3. Pass 1: Scan container items for exact id+components match & merge partial stacks
+data modify storage x1_quickstack:transfer chest_items set from block ~ ~ ~ Items
+function x1_quickstack:logic/merge_loop
+
+# 4. Pass 2: If exact match existed in container and items remain, place into first empty slot (0..26)
+execute if score #chest_has_match x1_qs_tmp matches 1 if score #player_count x1_qs_tmp matches 1.. run function x1_quickstack:logic/find_empty_slot with storage x1_quickstack:transfer cur
+
+# 5. If items still remain in player slot, keep updated entry for subsequent containers
+execute if score #player_count x1_qs_tmp matches 1.. store result storage x1_quickstack:transfer cur.count int 1 run scoreboard players get #player_count x1_qs_tmp
+execute if score #player_count x1_qs_tmp matches 1.. run data modify storage x1_quickstack:scan slots_next append from storage x1_quickstack:transfer cur
