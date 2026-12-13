@@ -4,7 +4,11 @@
     "#minecraft:signs",
     "#minecraft:hanging_signs",
     "#minecraft:banners",
-    "#minecraft:eggs",
+    "minecraft:egg",
+    {
+      "id": "#minecraft:eggs",
+      "required": false
+    },
     "minecraft:ender_pearl",
     "minecraft:snowball",
     "minecraft:bucket",

@@ -31,26 +31,77 @@
     "minecraft:red_shulker_box",
     "minecraft:black_shulker_box",
     "minecraft:bundle",
-    "minecraft:white_bundle",
-    "minecraft:orange_bundle",
-    "minecraft:magenta_bundle",
-    "minecraft:light_blue_bundle",
-    "minecraft:yellow_bundle",
-    "minecraft:lime_bundle",
-    "minecraft:pink_bundle",
-    "minecraft:gray_bundle",
-    "minecraft:light_gray_bundle",
-    "minecraft:cyan_bundle",
-    "minecraft:purple_bundle",
-    "minecraft:blue_bundle",
-    "minecraft:brown_bundle",
-    "minecraft:green_bundle",
-    "minecraft:red_bundle",
-    "minecraft:black_bundle",
+    {
+      "id": "minecraft:white_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:orange_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:magenta_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:light_blue_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:yellow_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:lime_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:pink_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:gray_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:light_gray_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:cyan_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:purple_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:blue_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:brown_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:green_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:red_bundle",
+      "required": false
+    },
+    {
+      "id": "minecraft:black_bundle",
+      "required": false
+    },
     "minecraft:bow",
     "minecraft:crossbow",
     "minecraft:trident",
-    "minecraft:mace",
+    {
+      "id": "minecraft:mace",
+      "required": false
+    },
     "minecraft:shield",
     "minecraft:elytra",
     "minecraft:flint_and_steel",
@@ -109,8 +160,17 @@
     "minecraft:music_disc_5",
     "minecraft:music_disc_pigstep",
     "minecraft:music_disc_relic",
-    "minecraft:music_disc_creator",
-    "minecraft:music_disc_creator_music_box",
-    "minecraft:music_disc_precipice"
+    {
+      "id": "minecraft:music_disc_creator",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_creator_music_box",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_precipice",
+      "required": false
+    }
   ]
 }
